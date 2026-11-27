@@ -19,13 +19,6 @@ This sample demonstrates how to create and configure a Syncfusion [Blazor HeatMa
 
 ## Prerequisites
 
-* Visual Studio 2022
-
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
-
-## Prerequisites
-
 - [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
 - [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet) compatible with the project's target framework
 
@@ -43,20 +36,37 @@ This sample demonstrates how to create and configure a Syncfusion [Blazor HeatMa
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the startup project directory for the hosted application.
+3. Navigate to the `Server` project directory:
+
+```bash
+cd Server 
+```
+
+4. Restore project dependencies:
 
 ```bash
 dotnet restore
+```
+
+5. Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts.
+6. Open the local URL displayed in the terminal after the application starts.
 
 ## Project Structure
 
-- `GettingStarted.sln` — Solution file for the sample application.
+- `GettingStarted.sln` — Visual Studio solution file containing the sample projects.
+
+- `Client/` — Contains the Blazor WebAssembly client application.
 
 - `Client/Pages/Index.razor` — Main HeatMap sample page containing the `SfHeatMap` implementation, data source initialization, axis definitions, palette configuration, and cell settings.
+  
+- `Server/` — Hosts and serves the Blazor WebAssembly application.
+
+- `Shared/` — Contains shared models and resources used by both the Client and Server projects.
 
 ## Support and Feedback
 
